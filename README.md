@@ -1,5 +1,5 @@
 # MIDWAZE-PDV-Analysis-ML-
-MIDWAZE is a machine-learning tool for automating the analysis of PDV data. Our paper explaining this tool can be found here: https://link.springer.com/article/10.1007/s40870-026-00510-3, but note that this version was trained with sample components DISABLED.
+MIDWAZE is a machine-learning tool for automating the analysis of PDV data. Our paper explaining this tool can be found here: https://link.springer.com/article/10.1007/s40870-026-00510-3. The state dictionary required for running MIDWAZE is NOT included here. Github does not allow files larger than 25 Mb, and the state dictionary is much larger than that. If you need the state dictionary, you will need to ask me for it using my email: susser@lanl.gov
 
 ## License
 
